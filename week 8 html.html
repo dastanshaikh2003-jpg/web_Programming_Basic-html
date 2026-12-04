@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<title> Coffee and Tea with Order Buttons</title>
+<style>
+    .container {
+        display: flex;
+        gap: 20px;
+        font-family: Arial, sans-serif;
+
+    }
+
+    .drink-card {
+        background-color: #f9f9f9;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        text-align: center;
+        width: 200px;
+    }
+
+    .drink-card {
+
+        /* card padding: keeps space between the border and in */
+        padding: 20px;
+    }
+
+    .drinkl-card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .drink-card h3 {
+        margin: 10px 0;
+        color: #333;
+    }
+
+    /* button styling with padding */
+    .order-btn {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+
+    /* button padding:10px top/botton, 24px left/right */
+
+
+
+    .order-btn:hover {
+        background-color: #45a049;
+    }
+</style>
+
+</html>
+
+<body>
+    <div class="container">
+
+        <!-- Coffee Card -->
+        <div class="drink-card">
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzkynL288Uv7tWAM_qlNKuMDUEmN5CYmyojgEaBgtlMQ&s">
+            <h3> hot Coffee</h3>
+            <button class="order-btn">Order Coffee</button>
+        </div>
+        <!-- Tea Card -->
+        <div class="drink-card">
+            <img
+                src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAlAMBIgACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAAAQQCAwUGB//EADwQAAIBAgMGAwYFAgUFAQAAAAECAAMRBBIhBSIxMkFRE1JhBiMzQnHwYoGRsdGhwSREU3KSFHOCg5ND/8QAGQEBAQEBAQEAAAAAAAAAAAAAAAIBAwQF/8QAIBEBAQEAAgIDAQEBAAAAAAAAAAECAxESMQQTIVEyQf/aAAwDAQACEQMRAD8A+xkKyqtU2pDkbvBLFg9QWrjkXv8AesEqoV6gzUm5F8sFWVgjtmrHlfywIBYMzoL12517CAFCstM3otzt2kgMzFEbLVA3380Aqyl6Yy0l5080CCFKBahtQHK3eSSzMHqKBWHIveCVC5qgvRY7qdoKspCVGzVTyP5YAFg+dBeudGTsPu0gBVVlpktSb4jH5ZlZi/hq1qw1ap3ExGVgzIpWmvOnmgGClAj6Yccr9z93hrsymoAtRfhjzQSoTxGF6B5afY/d5LAqVFQ5nb4Z8sACwfOoviDxTsJC2W4pHMjfEPlkgMW8NTauONTuIWzXNMZVX4g80CLKaeQn/DjVX7n7vJO9l8TdK/CA+b70kXUJ4hF6B4U+xkndt4m+W+Hb5fvSAu3iZwP8Ra2TpaF3c3hbwb4pPy9/7ybNn8O/vrX8TpbtIXev4e4E+IPN96wIAXJkv/h/P6w29l8Xdy/C/F96RdcniW9x/p+sk7tvEGYN8P8AD96QIdadQ5sUxSp5REM1OmcuITxH80QMgWBLoM1U86eWQAoQohvRPM/aZAMxKobVBzt3kAqylkFqQ5l7wBylVR92ivK/mg5mYPUGWqvIg+aDZQGcXpfKvaSbhgrm9Q8jdoEDMGLqoauRvJ2gABStPWmedu0mxzFFIFUcz95qq16aEW0T5lHzQMyFKhGa1Ecr9zJJJYNU3ai8i+ac7EbSK3FOmpTorGUn2viWYEeGCOBtwkXkzHSceq7wJDGoq3rnRk7D7tIFgjLTOZG+I1+WcAbVxOcv4ihjxNpsp7TrAEZlseItxk/dlv1adshSvhlrUBwcd5JuxU1QA6/DHmnNpY9mUKwUr2l6nXSoNTvdCen0lTcqLixsu2cuF99bWn6SFsoIp6hviE/L96zPIxXMre86t3EgDjk3AOcH5paWNlyeGW9xe4qesHeympoV+H+OTdcue3uOATreCLWz65vh2+WAuc/iZff8Mnp3kKMt/C3sx95+H71mWubJf33n9IG8SKe6V+J+L71gQrVKYy4dRUTzGJKrUqAHDsETsYgCAQFc5aY5W7wSSQzjLVHKneDYKGcXpnlXtJIYMFc3qnlbtAgXBLIMztzIflkHKqkBroeZj0mQBzFUNqvzN3nO2riEw1MM5yUgpckyd68Z2rGfK9JxGLsuVBZRONjcflpNUuzKvHLraeS217TYnE13TDVFTDWIDAb1x6Ea/rOA5bEJkNNWJfM1Qi2c9CQO0+fv5Gr6fS4/iyftekxPtMhfKlJwx0swsQb2AMpv7Q1FVajZVplrG6k9OgE5iYaoVClrACwCi1hNtPAleUv20aea679165x5nqOth9tV7VmemHNMAinS1cg/h0t1/SWRtTEs1B6OHqvSrNbcT4fS734fT076TkUsPXp/DqOOHr9JvyYgqVZ7g2uCg1tM7kLh28PtXEXqZ8M1Nab+GbsCWJtlIAJsDfrL+D28rUXNWmRXpD3tFWDuna4B+7zytq6szCoQXN2IQC5tbXTXSTTqVqPilfCLVedigzN9SNTKnLZ6rnrhlfRNn7Up1wMjMp7MCDOslYOBmAPrPlNPFeGq01oLTRUFMZLGyjpr0nqNk7S3C9OrUqk7zak9tLHh9BO+PlWe3m5fjfx683D+Iu83DL0kDdvk1Dc58neacFiFxCJURgVI4gywVygFWCA8wPzT6GNTU7j5+s+N6YWAXJm915+t+0k3Nswy5fh2+eLhSdPdDoIO7lD65vh/hlpQypUOas3hv5REO1NGtiBnfvEDMXUllF2PMvaRYKCqm6HmftMgCSQhs45yesgZSt0BFP5h3gRYFQrHKo4MOs5+29mna+y6+EV/DrcVY8Af4nSNgAX1pnlHaawGWoQ3HvJ3manVVjVze4+J4nZGK2djjh9oUGoMoCpfeDAdQesuUKVPSfW8bSoYql4ONw9OtS8rLeedxfsjs6oS2DxFXDN5H31/n+s8HJ8XU/y+lx/Nzfzc6eUpogGgE2ADp+06tX2Yx9I+6qYesv4Xyn9D/MqtsraNPnwlU/7QD+08t4tz3HpnNi+qriCZsOExa82Erj/1N/ExOGxR/wArX/8Ak38SPCr8s/1jpNbKp4iWVwOMb/LVR6stv3m1NlYlzvNRp/7nH9rzZx6vqJvJie65b0h0P6yzshapxq0aZI8QWOUXP1nYwuw8NmH/AFOKZ/w01sP1M7uDoYbBqVwdBad+LcWP5mejHxd3/X483J8rMnWf1bwNNsHhWNU3qZb+vDr6/SEwT1VzV6rpmGgFrn85L3anva30l86EZ9Tfct8s+jx4mZ1Hzd6tvbzG0BX2VikqU6r5SQcra29J6DB1fGw61EF/EF3/AAzg+0FXxq3h3BKkC4na2WmXAUwp4C7+ojPtuvS0rPTAWkniL0aJKh2F6JCp2MTo5psDuk2VeB7xqbMRZhwXvJ0tvaoeUSTe4vq/QwMeG8NWOhXtNbKFfQ3B6zb10Nn6+swdewtre0ytjVVGkqVOEu1NVlOqNJKlKsSOBMpVatQcGMuVuso1uElSvUxFUE75/WValeob3YzZV4yu0lSM7X4zfRYnqZX6yzQEMX8GuaoJ2KS3tOfgKdtZ1qa2EuJtbKY30sLkG9vpIx2LWgjhG3yN70+kr4vGLhr671radJzqKVto1NwXQcWtuj+Yt/5GSf1jg8M2NxgJNlBuT2E9MFGVRYKE5R3mrCYanhqICjMvUniTN5sLZ9b8npKzOmavbEqtTedsh7RJOThVF26mJSWfra5PTtIsLWvcHie0y6kjj1mL8jZeFtYGIMytfpNFJ8zEGWktJ9q9K1QZCVb8pVrCdGtTDr6jhOZWJBIPGZfxsUa3WUKvWdCtKFYSKpRqjWaGEtOtzNfhzGtKrrwl3DU9ZhTp66y9h0sZsKvYVLAS49QUqRY9uEr0mCreUsZjKlSrkpJuj5u83vqJ67akw3jVTWxTl2JvYnQTqYWv4TBUtl6i051GlUc750lwAU1sO0mKrtq2YZxqT0k8OGt+PpNWD+Et+awm8dbfnO0cqjUaBcw7xJGa25bLE1ibfl/eDrx/TvMrRAqMmRiZkHI4ze6Bx2PcSnVvS0qjKP8AUHL+fb9pipW017A3nH2tjRRUMBc+ktV1qBc1rqfmU3E5eKpGsLGc7VSRVo7UoYpc1KoCL2/OYvWQ9Z5nbOxMQlZsTgKhpVetuDfWcSptvbOB3cVhPEA+ZDON1XaZle7NRbyM6zwB9tculTD11PqsxPtyPkw9Zv8Aw4zfI8X0NaigzY2PpUFLO6hRxJPCfND7VbWxW7hMAy34NUNpZwWz9o4+qKm0qxqW4Uxoo/KPJni+i7P2nRxwLU2JX5Ta15dQr0nncDhzRUZRa3advDU61QXPCXKirgccBLWGo5iGYaE6DvNWEpB3y0l8RhxtwH1M6+HoCmATvNbj2lyItZouVcv6mZWvx6f1mXS0Tohja/HSJNh1iBlERASCLyYgU6uAS5bDu1BzqcnA/UcJQxOHxiG7YaliF81PRv0nbkWmWN7eSr1MMpy16dWi3lYW/eU6+GwFYauDfus9wyK4s6hh2IvKVXY+z6t82Dognqi5T/SRcKm3ha2xtm1Cblf+Blc7D2Yut1/4Ge5f2b2Y3/41B9KrfzMB7LbK60qp+tZv5mfWr7Hi0wOzaJ0Y6dkA/vLFOvgUIWmrVG6KDr+gnsKfs1sdDf8A6Gm//cJf9zOjh8Lh8MtsNh6VEdqaBf2j62XkeVwOE2hXsaGBWip+evu/0NzOzh9jcGxuIasfIu6n8mdaTLmZEXVrCnTWmoWmoVRwAFgJlaTEpiIkxAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERA/9k=">
+            <h3> milk Tea</h3>
+            <button class="order-btn">Order Tea</button>
+        </div>
+    </div>
+</body>
+
+</html>

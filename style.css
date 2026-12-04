@@ -1,0 +1,57 @@
+  /* Heading color change */
+  h1 {
+      color: green;
+      background-color: yellow;
+  }
+
+  /* Paragraph color change */
+  p {
+      color: blue;
+
+  }
+
+  h2 {
+      color: hotpink;
+
+  }
+
+  p {
+      color: skyblue;
+
+  }
+
+  h3 {
+      color: skyblue;
+
+  }
+
+  p {
+      color: orange;
+
+  }
+
+  BODY {
+      background-color: antiquewhite;
+  }
+
+  /* class assigned pharagh color change  */
+  .lead {
+      color: gold;
+  }
+
+  .hobby {
+      color: blueviolet;
+  }
+
+  .me {
+      color: red;
+  }
+
+  .uni {
+      color: green;
+  }
+
+  #topic {
+      background-color: #0f766e;
+      color: #fff8e7;
+  }

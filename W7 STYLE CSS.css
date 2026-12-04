@@ -1,0 +1,87 @@
+/* basic settings */
+body {
+    
+    margin: 0;
+    font-family:monospace,Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/* Hero styles */
+.Hero{
+    background-color: #0f766e;
+    color: #fff8e7;
+    text-align: center;
+    padding: 40px ;
+
+}
+.Hero h1 {
+    font-size: 40px;
+}
+.Hero p {
+    font-size: 10px;
+}
+.Hero img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+}
+.hero img {
+    display: block;
+    background-color: #dd8227;
+    color: #021530;
+    text-decoration: none;
+    padding: 12px;
+    margin: 20px auto;
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* general selection */
+.section {
+    background-color: #fff8e7;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* Heading  */
+  h2 {
+      color: hotpink;
+  }
+
+  /* Lists */
+  li {
+      margin: 10px;
+  }
+
+  /* Table  */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+
+    }
+    th {
+        background-color: #0f766e;
+        color: #fff8e7;
+    }
+
+    /* Form */
+    input,textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        margin-bottom: 1px solid #cccccc;
+        border-radius: 5px;
+    }
+
+    input[type="submit"]{
+        background-color: #cccccc;
+        color: aqua;
+        cursor: pointer;
+       }
+          
